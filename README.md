@@ -22,7 +22,7 @@
 把本仓库克隆到 DSH 的用户技能目录：
 
 ```sh
-git clone https://github.com/<your-account>/dshgo-qq-share.git ~/.dsh/skills/dshgo-qq-share
+git clone https://github.com/YutoriNatsu-one/dshgo-qq-share.git ~/.dsh/skills/dshgo-qq-share
 ```
 
 DSH 会自动发现新技能，无需重启。
